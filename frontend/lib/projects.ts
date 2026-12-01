@@ -52,7 +52,6 @@ export const projectTypes = [
         image: {
           src: "/images/unicon/projects/cas-university-of-agriculture-faisalabad.webp",
           alt: "Front of the Center of Advanced Studies building at the University of Agriculture, Faisalabad",
-          position: "center top",
         },
       },
       {
