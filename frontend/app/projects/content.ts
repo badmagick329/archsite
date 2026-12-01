@@ -9,7 +9,6 @@ export const projectsContent = {
   header: {
     eyebrow: "Projects",
     title: "Projects across five Areas of Practice.",
-    description: "Photographs are being added.",
   },
   emptyState: "Projects to follow.",
   photoPlaceholder: "Photograph to follow",

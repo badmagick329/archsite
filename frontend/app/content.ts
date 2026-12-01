@@ -30,14 +30,14 @@ export const homeContent = {
       "Integrated expertise across the built environment, from early planning and design through implementation and delivery.",
     items: [
       { slug: "architecture-engineering", imageKey: "architecture", tone: "architecture" },
-      { slug: "urban-planning", imageKey: "conservation", tone: "planning" },
-      { slug: "heritage-conservation", imageKey: "interiors", tone: "conservation" },
+      { slug: "urban-planning", imageKey: "planning", tone: "planning" },
+      { slug: "heritage-conservation", imageKey: "conservation", tone: "conservation" },
       { slug: "interior-design", imageKey: "interiors", tone: "interiors" },
       { slug: "project-management", imageKey: "delivery", tone: "delivery" },
     ],
   },
-  // Provisional selection, to be revisited once project photographs are
-  // reviewed. Must not repeat a Project listed under `awards`.
+  // Every pick has its own photograph. Must not repeat a Project listed
+  // under `awards`.
   featuredProjects: {
     title: "Featured projects",
     description: "Selected work across UNICON's Areas of Practice.",

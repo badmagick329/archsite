@@ -4,7 +4,6 @@ import { ArrowRight } from "lucide-react";
 
 import { ImagePlaceholder } from "@/components/image-placeholder";
 import { getProject, projectsHref } from "@/lib/projects";
-import { uniconImages } from "@/lib/unicon-images";
 
 /**
  * Homepage grid of featured Projects, drawn from the shared Projects data by
@@ -22,7 +21,7 @@ export function FeaturedProjects({
     <div className="grid gap-6 md:grid-cols-2">
       {projectSlugs.map((slug) => {
         const { project, projectType } = getProject(slug);
-        const image = project.imageKey ? uniconImages[project.imageKey] : null;
+        const image = project.image;
 
         return (
           <article

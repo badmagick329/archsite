@@ -2,7 +2,6 @@ import Image from "next/image";
 
 import { ImagePlaceholder } from "@/components/image-placeholder";
 import { type Project, type ProjectType } from "@/lib/site-data";
-import { uniconImages } from "@/lib/unicon-images";
 import { cn } from "@/lib/utils";
 
 type ProjectCardProps = {
@@ -25,7 +24,7 @@ const projectSurfaceClasses = {
  * it.
  */
 export function ProjectCard({ projectType, project, photoPlaceholder }: ProjectCardProps) {
-  const image = project.imageKey ? uniconImages[project.imageKey] : null;
+  const image = project.image;
   const surfaceClass =
     projectSurfaceClasses[projectType.slug as keyof typeof projectSurfaceClasses] ??
     "bg-card";

@@ -3,12 +3,11 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { getProject, projectsHref } from "@/lib/projects";
-import { uniconImages } from "@/lib/unicon-images";
 
 /**
- * Homepage list of award-winning and nominated Projects. Cards are text-led;
- * a Project that later gains its own photograph (`imageKey`) shows it above
- * the text with no change here. The award wording is the Project's `status`.
+ * Homepage list of award-winning and nominated Projects. A Project with its
+ * own photograph (`image`) shows it above the text; one without stays
+ * text-led. The award wording is the Project's `status`.
  */
 export function AwardProjects({
   projectSlugs,
@@ -19,7 +18,7 @@ export function AwardProjects({
     <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
       {projectSlugs.map((slug) => {
         const { project, projectType } = getProject(slug);
-        const image = project.imageKey ? uniconImages[project.imageKey] : null;
+        const image = project.image;
 
         return (
           <Link

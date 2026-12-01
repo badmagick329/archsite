@@ -1,4 +1,4 @@
-import { type UniconImageKey } from "@/lib/unicon-images";
+import { type UniconImage, type UniconImageKey } from "@/lib/unicon-images";
 
 export const siteUrl = "https://www.uniconconsulting.com";
 
@@ -13,16 +13,17 @@ export const contactDetails = {
  * One Project. The client wants Projects shown as a photo and a title (plus
  * the city), with no dates or write-ups (client notes, 2026-12-01), so the
  * only optional text is `location` and an award or nomination in `status`.
- * `slug` doubles as the Project's anchor id on the Projects page. `imageKey`
- * stays empty until a photograph of this Project itself exists: cards show a
- * placeholder instead of borrowing a photo of other work.
+ * `slug` doubles as the Project's anchor id on the Projects page. `image` is
+ * a photograph of this Project itself, never of other work. A Project with no
+ * photo from any source leaves it unset and shows a placeholder, so the
+ * client can be asked for one.
  */
 export type Project = {
   slug: string;
   name: string;
   location?: string;
   status?: string;
-  imageKey?: UniconImageKey;
+  image?: UniconImage;
 };
 
 /** An Area of Practice as the Projects page presents it. */

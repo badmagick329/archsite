@@ -6,8 +6,9 @@ import { type Project, type ProjectType } from "@/lib/site-data";
  * from here, so a Project's name, location and recognition are written once.
  *
  * Names follow the old site. `summary` is the client brief's one-line
- * description of each area, copied verbatim. `imageKey` is the provisional
- * area image shown beside each area heading on Projects.
+ * description of each area, copied verbatim. `imageKey` picks the area's own
+ * photograph, shown beside each area heading on Projects; each Project's
+ * `image` is a photograph of that Project alone.
  */
 export const projectTypes = [
   {
@@ -21,47 +22,84 @@ export const projectTypes = [
         slug: "arts-council-bahawalpur",
         name: "Arts Council Building",
         location: "Bahawalpur",
+        image: {
+          src: "/images/unicon/projects/arts-council-bahawalpur.webp",
+          alt: "Beige facade of the Arts Council Building in Bahawalpur",
+        },
       },
       {
         slug: "cas-water-muet-jamshoro",
         name: "Center of Advanced Studies (Water)",
         location: "MUET, Jamshoro",
+        image: {
+          src: "/images/unicon/projects/cas-water-muet-jamshoro.webp",
+          alt: "Center of Advanced Studies (Water) building behind a lawn at MUET, Jamshoro",
+        },
       },
       {
         slug: "cas-energy-uet-peshawar",
         name: "Center of Advanced Studies (Energy)",
         location: "UET, Peshawar",
+        image: {
+          src: "/images/unicon/projects/cas-energy-uet-peshawar.webp",
+          alt: "Entrance court of the Center of Advanced Studies (Energy) at UET, Peshawar",
+        },
       },
       {
         slug: "cas-university-of-agriculture-faisalabad",
         name: "Center of Advanced Studies",
         location: "University of Agriculture, Faisalabad",
+        image: {
+          src: "/images/unicon/projects/cas-university-of-agriculture-faisalabad.webp",
+          alt: "Front of the Center of Advanced Studies building at the University of Agriculture, Faisalabad",
+          position: "center top",
+        },
       },
       {
         slug: "mira-phailbus-centre-kinnaird",
         name: "Mira Phailbus Centre",
         location: "Kinnaird College for Women, Lahore",
+        image: {
+          src: "/images/unicon/projects/mira-phailbus-centre-kinnaird.webp",
+          alt: "Brick courtyard and lawn of the Mira Phailbus Centre, Kinnaird College for Women, Lahore",
+        },
       },
       {
         slug: "royal-palm-golf-country-club",
         name: "Royal Palm Golf and Country Club",
         location: "Lahore",
+        image: {
+          src: "/images/unicon/projects/royal-palm-golf-country-club.webp",
+          alt: "Clubhouse of the Royal Palm Golf and Country Club, Lahore, seen across a lawn",
+        },
       },
       {
         slug: "expo-centre-lahore",
         name: "Expo Centre",
         location: "Fortress Stadium, Lahore",
+        image: {
+          src: "/images/unicon/projects/expo-centre-lahore.webp",
+          alt: "Expo Centre at Fortress Stadium, Lahore, behind a lawn",
+        },
       },
       {
         slug: "karmanwala-darbar-okara",
         name: "Karmanwala Darbar",
         location: "Okara",
+        image: {
+          src: "/images/unicon/projects/karmanwala-darbar-okara.webp",
+          alt: "White domed building of Karmanwala Darbar, Okara",
+        },
       },
       {
         slug: "usaid-schools-bagh",
         name: "USAID Schools",
         location: "Bagh District, AJK",
         status: "Design-Build Institute of America Honor Award, 2012",
+        image: {
+          src: "/images/unicon/projects/usaid-schools-bagh.webp",
+          alt: "Red-roofed USAID school buildings on a wooded hillside, Bagh District",
+        },
       },
       {
         slug: "sos-junior-school-lahore",
@@ -80,12 +118,16 @@ export const projectTypes = [
     title: "Urban Planning",
     summary:
       "Master planning, urban development, housing, industrial planning and the regeneration of existing urban areas.",
-    imageKey: "delivery",
+    imageKey: "planning",
     projects: [
       {
         slug: "green-palms-gwadar",
         name: "Green Palms Housing Project",
         location: "Gwadar",
+        image: {
+          src: "/images/unicon/projects/green-palms-gwadar.webp",
+          alt: "Foundation works on site at the Green Palms Housing Project, Gwadar",
+        },
       },
       // Master plan plus water supply and sewerage design; the client placed
       // it under Urban Planning (client notes, 2026-12-01).
@@ -93,31 +135,55 @@ export const projectTypes = [
         slug: "fort-munro",
         name: "Fort Munro",
         location: "Dera Ghazi Khan",
+        image: {
+          src: "/images/unicon/projects/fort-munro.webp",
+          alt: "Lake and stone embankments at Fort Munro, Dera Ghazi Khan",
+        },
       },
       {
         slug: "rohtas-fort-jhelum",
         name: "Rohtas Fort",
         location: "Jhelum",
+        image: {
+          src: "/images/unicon/projects/rohtas-fort-jhelum.webp",
+          alt: "Gateway of Rohtas Fort, Jhelum",
+        },
       },
       {
         slug: "lahore-fort-infrastructure-plan",
         name: "Lahore Fort Infrastructure and Environmental Plan",
         location: "Lahore",
+        image: {
+          src: "/images/unicon/projects/lahore-fort-infrastructure-plan.webp",
+          alt: "Postern gate in the walls of Lahore Fort",
+        },
       },
       {
         slug: "shalimar-gardens-lahore",
         name: "Shalimar Gardens",
         location: "Lahore",
+        image: {
+          src: "/images/unicon/projects/shalimar-gardens-lahore.webp",
+          alt: "Fountain tank at Shalimar Gardens, Lahore",
+        },
       },
       {
         slug: "ghanta-ghar-multan",
         name: "Ghanta Ghar",
         location: "Multan",
+        image: {
+          src: "/images/unicon/projects/ghanta-ghar-multan.webp",
+          alt: "Ghanta Ghar clock tower and building, Multan",
+        },
       },
       {
         slug: "peshawar-beautification-plan",
         name: "Beautification & Development Plan of Peshawar",
         status: "Asian Townscape Award, 2016",
+        image: {
+          src: "/images/unicon/projects/peshawar-beautification-plan.webp",
+          alt: "Aerial rendering of a landscaped corridor, Beautification & Development Plan of Peshawar",
+        },
       },
       {
         slug: "hussain-agahi-urban-renewal",
@@ -129,6 +195,10 @@ export const projectTypes = [
         slug: "skardu-khaplu-master-plan",
         name: "Master Plan of Skardu & Khaplu",
         location: "Gilgit-Baltistan",
+        image: {
+          src: "/images/unicon/projects/skardu-khaplu-master-plan.webp",
+          alt: "Skardu valley beneath the mountains of Gilgit-Baltistan",
+        },
       },
     ],
   },
@@ -143,6 +213,10 @@ export const projectTypes = [
         slug: "gpo-murree",
         name: "GPO",
         location: "Murree",
+        image: {
+          src: "/images/unicon/projects/gpo-murree.webp",
+          alt: "Red-roofed GPO building in Murree",
+        },
       },
       {
         slug: "services-club-multan",
@@ -162,12 +236,20 @@ export const projectTypes = [
       {
         slug: "al-baraka-bank",
         name: "Al Baraka Bank (formerly Emirates Bank)",
+        image: {
+          src: "/images/unicon/projects/al-baraka-bank.webp",
+          alt: "Banking hall of Al Baraka Bank with timber counters",
+        },
       },
       // The client asked for the branch count rather than a list of cities.
       {
         slug: "mcb-bank",
         name: "MCB Bank",
         location: "40 branches",
+        image: {
+          src: "/images/unicon/projects/mcb-bank.webp",
+          alt: "Teller counters in an MCB Bank branch",
+        },
       },
     ],
   },

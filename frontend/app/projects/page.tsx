@@ -15,7 +15,6 @@ export default function ProjectsPage() {
         <ImageBanner
           eyebrow={projectsContent.header.eyebrow}
           title={projectsContent.header.title}
-          description={projectsContent.header.description}
           image={uniconImages.delivery}
           tone="strong"
         />

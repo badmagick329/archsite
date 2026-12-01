@@ -18,9 +18,8 @@ export function ProjectSections({
   return (
     <section className="mx-auto w-full max-w-7xl space-y-16 px-6 py-12 lg:px-10 lg:py-16">
       {projectTypes.map((projectType) => {
-        // The provisional area image illustrates the Area of Practice as a
-        // whole; it sits beside the heading so no single Project is shown
-        // with a photograph of other work.
+        // The area image illustrates the Area of Practice as a whole and sits
+        // beside the heading; Project cards carry their own photographs.
         const areaImage = uniconImages[projectType.imageKey];
 
         return (
