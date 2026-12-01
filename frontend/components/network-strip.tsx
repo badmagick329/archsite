@@ -21,14 +21,15 @@ export function NetworkStrip({ items }: NetworkStripProps) {
   return (
     <div className="flex border border-border/70" aria-label="Client sectors and collaborations">
       <div className="min-w-0 flex-1 overflow-hidden">
-        <div className={cn("flex w-max animate-[unicon-ticker_32s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:animate-none", paused && "[animation-play-state:paused]")}>
+        {/* The cycle is longer than the original 32s because the larger logos widen the track; this keeps the scroll speed close to what it was. */}
+        <div className={cn("flex w-max animate-[unicon-ticker_52s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:animate-none", paused && "[animation-play-state:paused]")}>
           {[...items, ...items].map((item, index) => (
-            <div key={`${item.label}-${index}`} aria-hidden={index >= items.length} className="flex items-center gap-5 border-r border-border/70 px-6 py-4 text-sm font-medium uppercase tracking-[0.14em] text-muted-foreground">
+            <div key={`${item.label}-${index}`} aria-hidden={index >= items.length} className="flex items-center gap-3 border-r border-border/70 px-5 py-3 text-base font-medium uppercase tracking-[0.14em] text-muted-foreground sm:gap-4 sm:px-8 sm:py-4 sm:text-lg">
               {item.logo ? (
-                <div className="relative h-8 w-28 shrink-0">
-                  <Image src={item.logo} alt={item.label} fill unoptimized sizes="112px" className="object-contain object-center" />
+                <div className="relative h-12 w-40 shrink-0 sm:h-16 sm:w-56">
+                  <Image src={item.logo} alt={item.label} fill unoptimized sizes="(min-width: 640px) 224px, 160px" className="object-contain object-center" />
                 </div>
-              ) : <><span className="size-1.5 shrink-0 bg-primary" />{item.label}</>}
+              ) : <><span className="size-2 shrink-0 bg-primary sm:size-2.5" />{item.label}</>}
             </div>
           ))}
         </div>

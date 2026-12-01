@@ -2,14 +2,14 @@ export const contactContent = {
   meta: {
     title: "Contact",
     description:
-      "Contact Unicon Consulting's Lahore office about commissions, planning studies and collaborations.",
+      "Contact UNICON Consulting's Lahore office about commissions, planning studies and collaborations.",
   },
   header: {
     eyebrow: "Contact",
     title:
       "A direct and credible entry point for project, institutional, or collaboration inquiries.",
     description:
-      "For project, institutional, or collaboration inquiries with Unicon Consulting.",
+      "For project, institutional, or collaboration inquiries with UNICON Consulting.",
     asideTitle: "Inquiry Types",
     asideBody:
       "New commissions, planning studies, institutional consultations, research conversations, and early-stage feasibility discussions.",
@@ -29,7 +29,7 @@ export const contactContent = {
     label: "Response",
     title: "How we can help.",
     description:
-      "Unicon works with public, private, educational, and institutional clients across a range of project types.",
+      "UNICON works with public, private, educational, and institutional clients across a range of project types.",
     items: [
       "New commissions, planning studies, and institutional consultations.",
       "A Lahore-based office with experience across regions and project scales.",

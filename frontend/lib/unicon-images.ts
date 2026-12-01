@@ -14,7 +14,7 @@ export type UniconImageKey =
 export const uniconImages = {
   logo: {
     src: "/images/unicon/logo-mark.webp",
-    alt: "Unicon Consulting",
+    alt: "UNICON Consulting",
   },
   heroSlides: [
     {

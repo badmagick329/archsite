@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Image from "next/image";
 
+import { IntroParagraphs } from "@/app/who-we-are/_components/intro-paragraphs";
 import { RecognitionList } from "@/app/who-we-are/_components/recognition-list";
 import { whoWeAreContent } from "@/app/who-we-are/content";
 import { ImageBanner } from "@/components/image-banner";
@@ -25,21 +26,11 @@ export default function WhoWeArePage() {
 
         <SectionShell
           title={whoWeAreContent.background.title}
-          label={whoWeAreContent.background.label}
           layout="stacked"
           accent
         >
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(22rem,0.95fr)] lg:gap-16">
-            <div>
-              <p className="max-w-3xl border-l-4 border-primary pl-5 text-sm font-medium leading-7 text-foreground sm:text-base sm:leading-8">
-                {whoWeAreContent.background.lead}
-              </p>
-              <div className="mt-8 max-w-3xl space-y-5 text-sm leading-7 text-muted-foreground sm:text-base sm:leading-8">
-                {whoWeAreContent.background.paragraphs.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-            </div>
+            <IntroParagraphs paragraphs={whoWeAreContent.background.paragraphs} />
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
               {[uniconImages.architecture, uniconImages.delivery].map((image) => (
                 <div key={image.src} className="relative min-h-64 overflow-hidden lg:min-h-72">
@@ -55,9 +46,6 @@ export default function WhoWeArePage() {
               ))}
             </div>
           </div>
-          <p className="mt-10 max-w-5xl bg-primary px-6 py-7 font-heading text-xl leading-relaxed text-primary-foreground sm:px-8 sm:text-2xl lg:mt-14">
-            {whoWeAreContent.background.closing}
-          </p>
         </SectionShell>
 
         <SectionShell
@@ -69,10 +57,7 @@ export default function WhoWeArePage() {
         >
           <div className="flow-root text-sm leading-7 text-muted-foreground sm:text-base sm:leading-8">
             <ProfilePlaceholder className="mb-8 aspect-[4/5] w-full border border-border/70 bg-background md:float-left md:mb-6 md:mr-10 md:w-[38%] lg:w-[34%] xl:w-[30%]" />
-            {[
-              ...whoWeAreContent.founder.introduction,
-              ...whoWeAreContent.founder.chapters.map((chapter) => chapter.body),
-            ].map((paragraph) => (
+            {whoWeAreContent.founder.paragraphs.map((paragraph) => (
               <p key={paragraph} className="mb-5 last:mb-0">
                 {paragraph}
               </p>
@@ -82,10 +67,10 @@ export default function WhoWeArePage() {
 
         <SectionShell
           title={whoWeAreContent.team.title}
-          label={whoWeAreContent.team.label}
           layout="stacked"
           accent
         >
+          <IntroParagraphs paragraphs={whoWeAreContent.team.paragraphs} className="mb-10" />
           <div className="grid gap-px border border-border/70 bg-border/70 sm:grid-cols-2 xl:grid-cols-3">
             {whoWeAreContent.team.members.map((member) => (
               <article key={member.name} className="bg-background px-5 py-6 sm:px-6">

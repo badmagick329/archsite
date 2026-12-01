@@ -1,0 +1,120 @@
+/*
+ * Label sizes are in viewBox units (the map is 1000 units wide), stepped by
+ * the map's own width so labels stay near 11-14px on screen. The short
+ * labels (KP, AJK, GB) cover narrow maps; the data module's label positions
+ * were checked against the largest short size and the full-label size.
+ */
+.map {
+  container-type: inline-size;
+}
+
+.label {
+  font-size: 36px;
+  font-weight: 600;
+  fill: var(--foreground);
+  stroke: var(--background);
+  stroke-width: 8px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.cityLabel {
+  font-size: 30px;
+  font-weight: 500;
+  fill: var(--muted-foreground);
+  stroke: var(--background);
+  stroke-width: 7px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
+.full {
+  display: none;
+}
+
+@container (min-width: 420px) {
+  .label {
+    font-size: 28px;
+    stroke-width: 6px;
+  }
+
+  .cityLabel {
+    font-size: 24px;
+    stroke-width: 6px;
+  }
+}
+
+@container (min-width: 560px) {
+  .label {
+    font-size: 22px;
+    stroke-width: 5px;
+  }
+
+  .cityLabel {
+    font-size: 19px;
+    stroke-width: 4px;
+  }
+
+  .short {
+    display: none;
+  }
+
+  .full {
+    display: inline;
+  }
+}
+
+.pulse {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/*
+ * Motion only when the visitor allows it; otherwise every marker and label is
+ * static and fully visible. The reveal wrapper sets data-reveal: "waiting"
+ * while the map is off screen, "play" once it scrolls into view. Without
+ * JavaScript the attribute never appears and the map stays static.
+ *
+ * The pulse runs twice and stops so all motion ends within about five
+ * seconds (WCAG 2.2.2 needs no pause control) and idle phones stop repainting.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal="waiting"] .marker {
+    opacity: 0;
+  }
+
+  [data-reveal="play"] .marker {
+    animation: drop-in 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--marker-index) * 70ms + 150ms);
+  }
+
+  [data-reveal="play"] .pulse {
+    animation: pulse 1600ms ease-out 2;
+    animation-delay: calc(var(--marker-index) * 70ms + 700ms);
+  }
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(2.6);
+  }
+}

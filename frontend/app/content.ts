@@ -1,121 +1,66 @@
 export const homeContent = {
   hero: {
-    titleAccent: "50 years",
-    title: "of shaping places.",
-    description:
-      "Architecture, planning and engineering practice across Pakistan since 1975.",
-    cta: "Explore Our Work",
+    eyebrow: "UNICON CONSULTING · EST. 1975",
+    // The brief's message, split only so the opening words can carry the
+    // brand accent; joined with a space it reads verbatim.
+    message: {
+      accent: "Over 50 years",
+      rest: "in architecture, planning and engineering.",
+    },
+    cta: "Explore our work",
   },
-  intro: {
+  about: {
+    title: "About Us",
     paragraphs: [
-      "Founded in Lahore in 1975, Unicon has worked across a wide range of scales and contexts — from individual buildings and historic sites to institutional campuses, infrastructure, urban development and regional planning.",
-      "Over five decades, the practice has brought together architecture, planning, engineering and project implementation, working with public institutions, development organisations and private clients across Pakistan and beyond.",
+      "Established in Lahore in 1975, UNICON is a multidisciplinary consultancy providing professional services in architecture, urban and regional planning, engineering, heritage conservation and project management.",
+      "Our work encompasses a diverse portfolio of projects in education, healthcare, housing, industry, infrastructure and cultural heritage. Over the years, we have worked closely with government institutions, development authorities, international organisations and private clients, both in Pakistan and overseas.",
+      "With expertise drawn from several professional disciplines, we are able to undertake projects from their initial conception and feasibility through to detailed design and implementation.",
     ],
-    cta: "About Unicon",
+    cta: "More About UNICON",
   },
+  projectLocations: {
+    title: "Project Locations",
+  },
+  // Homepage cards for the Areas of Practice. Titles and descriptions come
+  // from the shared Projects data; only the card image and colour strip are
+  // homepage-specific.
   practiceAreas: {
+    title: "Our Expertise",
     description:
       "Integrated expertise across the built environment, from early planning and design through implementation and delivery.",
     items: [
-      {
-        title: "Architecture Design",
-        disciplines: "Buildings · Institutional · Educational",
-        imageKey: "architecture",
-        href: "/projects#architecture",
-        tone: "architecture",
-      },
-      {
-        title: "Urban Planning",
-        disciplines: "Regional · Master Planning · Urban Renewal",
-        imageKey: "conservation",
-        href: "/projects#urban-planning",
-        tone: "planning",
-      },
-      {
-        title: "Engineering Design",
-        disciplines: "Civil · Structural · Infrastructure · Building Services",
-        imageKey: "engineering",
-        href: "/projects#engineering-design",
-        tone: "engineering",
-      },
-      {
-        title: "Conservation",
-        disciplines: "Conservation · Restoration · Rehabilitation",
-        imageKey: "interiors",
-        href: "/projects#conservation",
-        tone: "conservation",
-      },
-      {
-        title: "Interior Design",
-        disciplines: "Material · Spatial · Functional Detail",
-        imageKey: "interiors",
-        href: "/projects#interior-design",
-        tone: "interiors",
-      },
-      {
-        title: "Project Management",
-        disciplines: "Construction · Coordination · Supervision",
-        imageKey: "delivery",
-        href: "/projects#project-management",
-        tone: "delivery",
-      },
+      { slug: "architecture-engineering", imageKey: "architecture", tone: "architecture" },
+      { slug: "urban-planning", imageKey: "conservation", tone: "planning" },
+      { slug: "heritage-conservation", imageKey: "interiors", tone: "conservation" },
+      { slug: "interior-design", imageKey: "interiors", tone: "interiors" },
+      { slug: "project-management", imageKey: "delivery", tone: "delivery" },
     ],
   },
+  // Provisional selection, to be revisited once project photographs are
+  // reviewed. Must not repeat a Project listed under `awards`.
   featuredProjects: {
-    description:
-      "Selected work across the practice's six Areas of Practice.",
+    title: "Featured projects",
+    description: "Selected work across UNICON's Areas of Practice.",
     cta: "View All Projects",
-    items: [
-      {
-        name: "SOS Junior School",
-        location: "Lahore",
-        disciplines: "Architecture · Education",
-        recognition: "Nominated for the Aga Khan Award for Architecture.",
-        imageKey: "architecture",
-        href: "/projects#architecture",
-      },
-      {
-        name: "Beautification & Development Plan of Peshawar",
-        location: "Peshawar",
-        disciplines: "Urban Planning",
-        recognition: "Asian Townscape Award, 2016.",
-        imageKey: "conservation",
-        href: "/projects#urban-planning",
-      },
-      {
-        name: "Hussain Agahi Urban Renewal",
-        location: "Multan",
-        disciplines: "Urban Renewal",
-        recognition: "Nominated for the Aga Khan Award for Architecture.",
-        imageKey: "architecture",
-        href: "/projects#urban-planning",
-      },
-      {
-        name: "Services Club",
-        location: "Multan",
-        disciplines: "Conservation & Restoration",
-        recognition:
-          "ARCASIA Award for Architectural Excellence in Conservation, 1999–2000.",
-        imageKey: "interiors",
-        href: "/projects#conservation",
-      },
-      {
-        name: "USAID Schools",
-        location: "Bagh District, AJK",
-        disciplines: "Architecture · Education",
-        recognition: "Design-Build Institute of America Honor Award, 2012.",
-        imageKey: "delivery",
-        href: "/projects#project-management",
-      },
-      {
-        name: "Master Plan of Skardu & Khaplu",
-        location: "Gilgit-Baltistan",
-        disciplines: "Regional Planning",
-        recognition:
-          "Planning for settlements within the distinctive geographic and environmental context of northern Pakistan.",
-        imageKey: "delivery",
-        href: "/projects#urban-planning",
-      },
+    photoPlaceholder: "Photograph to follow",
+    projectSlugs: [
+      "arts-council-bahawalpur",
+      "cas-water-muet-jamshoro",
+      "mira-phailbus-centre-kinnaird",
+      "green-palms-gwadar",
+      "gpo-murree",
+      "royal-palm-golf-country-club",
+    ],
+  },
+  // Each award's wording is the Project's `status` in the shared data.
+  awards: {
+    title: "Award-winning projects",
+    projectSlugs: [
+      "services-club-multan",
+      "usaid-schools-bagh",
+      "peshawar-beautification-plan",
+      "sos-junior-school-lahore",
+      "hussain-agahi-urban-renewal",
     ],
   },
   collaborations: {

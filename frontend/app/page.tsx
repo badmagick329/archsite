@@ -2,8 +2,10 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { homeContent } from "@/app/content";
+import { AwardProjects } from "@/app/_components/award-projects";
 import { FeaturedProjects } from "@/app/_components/featured-projects";
 import { PracticeAreaGrid } from "@/app/_components/practice-area-grid";
+import { ProjectLocationsMap } from "@/app/_components/project-locations-map";
 import { HomeHero } from "@/app/_components/home-hero";
 import { ContactPanel } from "@/components/contact-panel";
 import { NetworkStrip } from "@/components/network-strip";
@@ -18,23 +20,22 @@ export default function Home() {
       <main>
         <HomeHero
           slides={uniconImages.heroSlides}
-          titleAccent={homeContent.hero.titleAccent}
-          title={homeContent.hero.title}
-          description={homeContent.hero.description}
+          eyebrow={homeContent.hero.eyebrow}
+          message={homeContent.hero.message}
           cta={homeContent.hero.cta}
         />
 
-        <SectionShell title="Five Decades of Practice" accent>
+        <SectionShell title={homeContent.about.title} accent>
           <div className="max-w-3xl">
             <div className="space-y-4 text-sm leading-7 text-muted-foreground sm:text-base">
-              {homeContent.intro.paragraphs.map((paragraph) => (
+              {homeContent.about.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
             <div className="mt-6 sm:mt-8">
               <Button asChild variant="outline">
                 <Link href="/who-we-are">
-                  {homeContent.intro.cta}
+                  {homeContent.about.cta}
                   <ArrowRight className="size-4" />
                 </Link>
               </Button>
@@ -43,22 +44,25 @@ export default function Home() {
         </SectionShell>
 
         <SectionShell
-          title="Areas of Practice"
-          description={homeContent.practiceAreas.description}
+          title={homeContent.projectLocations.title}
           accent
+          layout="stacked"
           className="bg-muted/20"
         >
-          <PracticeAreaGrid items={homeContent.practiceAreas.items} />
+          <ProjectLocationsMap />
         </SectionShell>
 
         <SectionShell
-          title="Selected Works"
+          title={homeContent.featuredProjects.title}
           description={homeContent.featuredProjects.description}
           accent
           layout="stacked"
         >
           <div className="grid gap-8">
-            <FeaturedProjects projects={homeContent.featuredProjects.items} />
+            <FeaturedProjects
+              projectSlugs={homeContent.featuredProjects.projectSlugs}
+              photoPlaceholder={homeContent.featuredProjects.photoPlaceholder}
+            />
             <div className="flex justify-start">
               <Button asChild size="lg">
                 <Link href="/projects">
@@ -68,6 +72,19 @@ export default function Home() {
               </Button>
             </div>
           </div>
+        </SectionShell>
+
+        <SectionShell
+          title={homeContent.practiceAreas.title}
+          description={homeContent.practiceAreas.description}
+          accent
+          className="bg-muted/20"
+        >
+          <PracticeAreaGrid items={homeContent.practiceAreas.items} />
+        </SectionShell>
+
+        <SectionShell title={homeContent.awards.title} accent>
+          <AwardProjects projectSlugs={homeContent.awards.projectSlugs} />
         </SectionShell>
 
         <SectionShell title="Clients and Collaborators" accent className="bg-muted/20">

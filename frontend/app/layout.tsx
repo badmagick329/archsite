@@ -11,11 +11,11 @@ const inter = Inter({subsets:['latin'],variable:'--font-sans'});
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Unicon Consulting",
-    template: "%s | Unicon Consulting",
+    default: "UNICON Consulting",
+    template: "%s | UNICON Consulting",
   },
   description:
-    "A Pakistan-based architecture and engineering consulting practice presenting selected work, research, and practice information.",
+    "A Pakistan-based architecture and engineering consulting practice presenting selected work and practice information.",
 };
 
 export const viewport: Viewport = {

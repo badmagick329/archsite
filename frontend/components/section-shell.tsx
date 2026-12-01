@@ -7,7 +7,7 @@ type SectionShellProps = {
   label?: string;
   title: string;
   description?: string;
-  children: ReactNode;
+  children?: ReactNode;
   className?: string;
   accent?: boolean;
   layout?: "split" | "stacked";

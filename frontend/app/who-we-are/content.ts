@@ -2,7 +2,7 @@ export const whoWeAreContent = {
   meta: {
     title: "Who We Are",
     description:
-      "Unicon Consulting, a Lahore architecture, planning and engineering practice founded in 1975 by Parvez Latif Qureshi: history, team and awards.",
+      "UNICON Consulting, a Lahore architecture, planning and engineering practice founded in 1975 by Parvez Latif Qureshi: history, team and awards.",
   },
   header: {
     eyebrow: "Who We Are",
@@ -10,47 +10,32 @@ export const whoWeAreContent = {
     description:
       "A Lahore-based practice working across buildings, settlements, infrastructure, conservation and implementation.",
   },
+  // Background, founder and team copy is the client's 2026-12-01 content brief, verbatim.
   background: {
-    label: "Background",
-    title: "A practice that grew beyond architectural design.",
-    lead:
-      "Unicon was founded in Lahore in 1975 by architect and planner Parvez Latif Qureshi. The practice was established at the beginning of a career that would increasingly move beyond architectural design into housing, urban planning, infrastructure and development.",
+    title: "Background",
     paragraphs: [
-      "This wider scope became part of Unicon's work over the years. Early assignments included housing and township planning, infrastructure and institutional projects, followed by work in regional and rural development, community-based programmes and the upgrading of settlements. The practice also developed experience in educational and healthcare facilities, industrial and public projects, post-earthquake reconstruction and the conservation of historic buildings and sites.",
-      "Many of these assignments involved more than design alone. Unicon has undertaken feasibility and planning studies, infrastructure design, architectural and engineering work, contract administration, construction supervision and implementation. This has allowed the practice to remain involved from the early planning of a project through to its development on the ground.",
+      "UNICON was established in Lahore in 1975 by architect and planner Parvez Latif Qureshi. Originally founded as UNICON International, the firm was conceived as a multidisciplinary consultancy, bringing together architecture, urban planning and engineering at a time of considerable urban and infrastructural development in Pakistan.",
+      "Over the years, UNICON developed a particular interest in the relationship between architecture and the broader processes of urban and regional development. Its early work in housing, infrastructure and land development was followed by an increasing involvement in public-sector projects, regional planning, rural development and community-based programmes. In 1998, the firm was incorporated as UNICON Consulting Services (Pvt.) Ltd.",
+      "An important dimension of UNICON's work has been its involvement in the social sector, particularly in education, healthcare and the improvement of low-income neighbourhoods. Working with government institutions and international development organisations has brought the firm into projects with complex social, economic and environmental considerations. Its involvement in the reconstruction of educational and healthcare facilities following the 2005 earthquake is a significant part of this experience.",
+      "Alongside the development of new buildings and infrastructure, UNICON has maintained a longstanding interest in the conservation of Pakistan's architectural heritage. Its work in this field extends from the restoration and rehabilitation of individual buildings to conservation planning for monuments and the renewal of historic urban areas.",
+      "Today, the firm draws on over 50 years of professional experience. The diversity of its work has contributed to an organisational structure in which architects, planners, engineers and specialist consultants work closely together, allowing UNICON to remain involved in projects from their initial planning and design through to construction and implementation.",
     ],
-    closing:
-      "The nature of the work has also brought Unicon into collaboration with public-sector institutions, local communities and international development organisations, and into projects in different parts of Pakistan and abroad.",
   },
   founder: {
     label: "Founder & Chief Executive",
     title: "Parvez Latif Qureshi",
-    introduction: [
-      "Parvez Latif Qureshi founded Unicon in Lahore in 1975. An architect and planner, his work over the past five decades has covered architecture, housing, urban and regional planning, infrastructure, community development and conservation.",
-      "Qureshi graduated in Architecture from the University of Engineering and Technology, Lahore, in 1974, where he stood First Class First. He went on to complete a Master of Architecture in Advanced Studies in Urban Settlements at the Massachusetts Institute of Technology (MIT) in 1979.",
-    ],
-    chapters: [
-      {
-        title: "Planning and development",
-        body: "His work has extended well beyond the design of individual buildings. He has been involved in large-scale housing and infrastructure projects, the upgrading of low-income settlements, rural development and planning at urban and regional scales. This has included major housing developments in Lahore, planning work in northern Pakistan and Sri Lanka, and community-based projects undertaken with government and international development organisations.",
-      },
-      {
-        title: "Architecture and reconstruction",
-        body: "Architecture has remained an important part of his work, particularly in education, healthcare and public and institutional projects. He has also worked extensively in areas requiring an understanding of local construction methods and seismic conditions. Following the 2005 earthquake, he led planning and design work for schools and Basic Health Units in AJK and Khyber Pakhtunkhwa under the Pakistan Earthquake Reconstruction and Recovery Program.",
-      },
-      {
-        title: "Conservation",
-        body: "His work in conservation includes the restoration and adaptive reuse of the historic Services Club in Multan, conservation planning for Rohtas Fort, and the restoration of Gurdwara Janam Asthan Sri Guru Ram Das in Lahore.",
-      },
-      {
-        title: "Professional practice",
-        body: "Qureshi has also worked as a consultant on urban and rural development, housing and social-sector projects for international organisations including the World Bank, UNICEF, UNDP and UNHCR. Alongside practice, he has remained involved in the architectural and planning profession through the Institute of Architects Pakistan and the Pakistan Council of Architects and Town Planners, as well as research and international forums concerned with housing, urban development and human settlements.",
-      },
+    paragraphs: [
+      "Parvez Latif Qureshi is an architect and planner with over five decades of experience in architecture and urban development in Pakistan and abroad. A graduate of the University of Engineering and Technology, Lahore, he went on to pursue postgraduate studies in urban settlements at the Massachusetts Institute of Technology (MIT).",
+      "His professional interests have long extended beyond architecture to matters of housing, community development and social welfare. Through his work with public institutions and international development organisations, he has been involved in the improvement of low-income neighbourhoods, the development of educational and healthcare facilities, and reconstruction in disaster-affected areas.",
+      "He also takes a keen interest in Pakistan's architectural and cultural heritage, having contributed to the conservation of several historic buildings and religious sites. As founder and Chief Executive of UNICON, he continues to be actively involved in the firm's work.",
     ],
   },
   team: {
-    label: "Team",
-    title: "A multidisciplinary team.",
+    title: "Our Team",
+    paragraphs: [
+      "UNICON brings together professionals with different academic backgrounds, technical expertise and years of experience. The team includes architects, urban planners, engineers, conservation specialists, researchers and project management professionals. Over the course of its history, UNICON has worked with several generations of architects, planners, engineers and other professionals. Their contributions have been an important part of the development of the firm and its work over the years.",
+      "The firm also works in association with local and international consultants, drawing on specialist expertise according to the requirements of individual projects.",
+    ],
     members: [
       { name: "FARRUKH JAMAL", role: "PROJECTS MANAGER" },
       { name: "RABIA QURESHI", role: "ARCHITECT" },

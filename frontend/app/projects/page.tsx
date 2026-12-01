@@ -19,7 +19,11 @@ export default function ProjectsPage() {
           image={uniconImages.delivery}
           tone="strong"
         />
-        <ProjectSections projectTypes={projectsContent.projectTypes} />
+        <ProjectSections
+          projectTypes={projectsContent.projectTypes}
+          emptyState={projectsContent.emptyState}
+          photoPlaceholder={projectsContent.photoPlaceholder}
+        />
       </main>
     </SiteShell>
   );
