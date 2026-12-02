@@ -82,15 +82,6 @@ export const projectTypes = [
         },
       },
       {
-        slug: "karmanwala-darbar-okara",
-        name: "Karmanwala Darbar",
-        location: "Okara",
-        image: {
-          src: "/images/unicon/projects/karmanwala-darbar-okara.webp",
-          alt: "White domed building of Karmanwala Darbar, Okara",
-        },
-      },
-      {
         slug: "usaid-schools-bagh",
         name: "USAID Schools",
         location: "Bagh District, AJK",
@@ -237,6 +228,17 @@ export const projectTypes = [
         image: {
           src: "/images/unicon/projects/gpo-murree.webp",
           alt: "Red-roofed GPO building in Murree",
+        },
+      },
+      // The client's folder filed it under architecture, but the client chose
+      // conservation, as the old site had it (client chat, 2026-12-01).
+      {
+        slug: "karmanwala-darbar-okara",
+        name: "Karmanwala Darbar",
+        location: "Okara",
+        image: {
+          src: "/images/unicon/projects/karmanwala-darbar-okara.webp",
+          alt: "White domed building of Karmanwala Darbar, Okara",
         },
       },
       {
