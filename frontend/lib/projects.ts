@@ -101,7 +101,7 @@ export const projectTypes = [
         },
       },
       // One card for the Lahore and Multan campuses; the Lahore photo is the
-      // cleaner of the two sets (client notes, 2026-12-02).
+      // cleaner of the two sets (client chat, 2026-12-02).
       {
         slug: "lgs-schools",
         name: "LGS Schools",
@@ -112,7 +112,7 @@ export const projectTypes = [
         },
       },
       // The only photo is a captioned scan of a print, too raw for a card;
-      // the firm is sending photos (client notes, 2026-12-02).
+      // the firm is sending photos (client chat, 2026-12-02).
       {
         slug: "asr-hostel",
         name: "ASR Hostel",
@@ -151,7 +151,7 @@ export const projectTypes = [
         },
       },
       // Master plan plus water supply and sewerage design; the client placed
-      // it under Urban Planning (client notes, 2026-12-01).
+      // it under Urban Planning (client chat, 2026-12-01).
       {
         slug: "fort-munro",
         name: "Fort Munro",
@@ -273,7 +273,7 @@ export const projectTypes = [
         },
       },
       // The client placed Hardee's and First Women Bank here provisionally
-      // and is double-checking with the firm (client notes, 2026-12-02).
+      // and is double-checking with the firm (client chat, 2026-12-02).
       {
         slug: "first-women-bank",
         name: "First Women Bank",

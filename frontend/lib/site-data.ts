@@ -11,7 +11,7 @@ export const contactDetails = {
 
 /**
  * One Project. The client wants Projects shown as a photo and a title (plus
- * the city), with no dates or write-ups (client notes, 2026-12-01), so the
+ * the city), with no dates or write-ups (client chat, 2026-12-01), so the
  * only optional text is `location` and an award or nomination in `status`.
  * `slug` doubles as the Project's anchor id on the Projects page. `image` is
  * a photograph of this Project itself, never of other work. A Project with no
