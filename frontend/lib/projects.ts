@@ -100,6 +100,28 @@ export const projectTypes = [
           alt: "Red-roofed USAID school buildings on a wooded hillside, Bagh District",
         },
       },
+      // One card for the Lahore and Multan campuses; the Lahore photo is the
+      // cleaner of the two sets (client notes, 2026-12-02).
+      {
+        slug: "lgs-schools",
+        name: "LGS Schools",
+        location: "Lahore and Multan",
+        image: {
+          src: "/images/unicon/projects/lgs-schools.webp",
+          alt: "Red-brick LGS school building with arched balconies and curved external staircases",
+        },
+      },
+      // The only photo is a captioned scan of a print, too raw for a card;
+      // the firm is sending photos (client notes, 2026-12-02).
+      {
+        slug: "asr-hostel",
+        name: "ASR Hostel",
+      },
+      {
+        slug: "multan-arts-council",
+        name: "Multan Arts Council",
+        location: "Multan",
+      },
       {
         slug: "sos-junior-school-lahore",
         name: "SOS Junior School",
@@ -248,6 +270,24 @@ export const projectTypes = [
         image: {
           src: "/images/unicon/projects/mcb-bank.webp",
           alt: "Teller counters in an MCB Bank branch",
+        },
+      },
+      // The client placed Hardee's and First Women Bank here provisionally
+      // and is double-checking with the firm (client notes, 2026-12-02).
+      {
+        slug: "first-women-bank",
+        name: "First Women Bank",
+        image: {
+          src: "/images/unicon/projects/first-women-bank.webp",
+          alt: "Corridor with glass partitions and timber trim in a First Women Bank office",
+        },
+      },
+      {
+        slug: "hardees",
+        name: "Hardee's",
+        image: {
+          src: "/images/unicon/projects/hardees.webp",
+          alt: "Hardee's dining area with red booths, timber ceiling baffles and glazed frontage",
         },
       },
     ],
