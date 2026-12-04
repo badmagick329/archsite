@@ -101,7 +101,7 @@ export function SiteShell({ children }: SiteShellProps) {
             </div>
             <div className="grid gap-5 text-sm leading-7 text-white/85 sm:grid-cols-2">
               <div className="grid content-start gap-3"><p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">Contact</p><a className="flex items-center gap-3 hover:text-white" href={`mailto:${contactDetails.email}`}><Mail className="size-4 shrink-0" />{contactDetails.email}</a><a className="flex items-center gap-3 font-medium text-white underline underline-offset-4 hover:no-underline" href={contactDetails.phoneHref}><Phone className="size-4 shrink-0" />{contactDetails.phone}</a></div>
-              <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">Office</p><address className="mt-3 flex items-start gap-3 not-italic"><MapPin className="mt-1 size-4 shrink-0" /><span>{contactDetails.address.map((line) => <span key={line} className="block">{line}</span>)}</span></address></div>
+              <div><p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/60">Offices</p><div className="mt-3 grid gap-3">{contactDetails.offices.map((lines) => <address key={lines[0]} className="flex items-start gap-3 not-italic"><MapPin className="mt-1 size-4 shrink-0" /><span>{lines.map((line) => <span key={line} className="block">{line}</span>)}</span></address>)}</div></div>
             </div>
           </div>
         </div>

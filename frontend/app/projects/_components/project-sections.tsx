@@ -33,7 +33,7 @@ export function ProjectSections({
                   {projectType.summary}
                 </p>
               </div>
-              <div className="relative aspect-[16/7] overflow-hidden border border-border/70">
+              <div className="relative aspect-[16/9] overflow-hidden border border-border/70">
                 <Image
                   src={areaImage.src}
                   alt={areaImage.alt}

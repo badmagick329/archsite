@@ -31,7 +31,7 @@ export default function WhoWeArePage() {
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(22rem,0.95fr)] lg:gap-16">
             <IntroParagraphs paragraphs={whoWeAreContent.background.paragraphs} />
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-              {[uniconImages.conservation, uniconImages.delivery].map((image) => (
+              {uniconImages.background.map((image) => (
                 <div key={image.src} className="relative min-h-64 overflow-hidden lg:min-h-72">
                   <Image
                     src={image.src}

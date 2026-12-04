@@ -17,34 +17,10 @@ export const projectTypes = [
     summary:
       "Architectural design and development of educational, healthcare, residential, commercial and public buildings.",
     imageKey: "architecture",
+    // The client wants the first row to open with colour, so the three pale
+    // buildings follow it (client chat, 2026-12-04). On the three-column
+    // grid each group of three is a row.
     projects: [
-      {
-        slug: "arts-council-bahawalpur",
-        name: "Arts Council Building",
-        location: "Bahawalpur",
-        image: {
-          src: "/images/unicon/projects/arts-council-bahawalpur.webp",
-          alt: "Beige facade of the Arts Council Building in Bahawalpur",
-        },
-      },
-      {
-        slug: "cas-water-muet-jamshoro",
-        name: "Center of Advanced Studies (Water)",
-        location: "MUET, Jamshoro",
-        image: {
-          src: "/images/unicon/projects/cas-water-muet-jamshoro.webp",
-          alt: "Center of Advanced Studies (Water) building behind a lawn at MUET, Jamshoro",
-        },
-      },
-      {
-        slug: "cas-energy-uet-peshawar",
-        name: "Center of Advanced Studies (Energy)",
-        location: "UET, Peshawar",
-        image: {
-          src: "/images/unicon/projects/cas-energy-uet-peshawar.webp",
-          alt: "Entrance court of the Center of Advanced Studies (Energy) at UET, Peshawar",
-        },
-      },
       {
         slug: "cas-university-of-agriculture-faisalabad",
         name: "Center of Advanced Studies",
@@ -70,6 +46,33 @@ export const projectTypes = [
         image: {
           src: "/images/unicon/projects/royal-palm-golf-country-club.webp",
           alt: "Clubhouse of the Royal Palm Golf and Country Club, Lahore, seen across a lawn",
+        },
+      },
+      {
+        slug: "arts-council-bahawalpur",
+        name: "Arts Council Building",
+        location: "Bahawalpur",
+        image: {
+          src: "/images/unicon/projects/arts-council-bahawalpur.webp",
+          alt: "Beige facade of the Arts Council Building in Bahawalpur",
+        },
+      },
+      {
+        slug: "cas-water-muet-jamshoro",
+        name: "Center of Advanced Studies (Water)",
+        location: "MUET, Jamshoro",
+        image: {
+          src: "/images/unicon/projects/cas-water-muet-jamshoro.webp",
+          alt: "Center of Advanced Studies (Water) building behind a lawn at MUET, Jamshoro",
+        },
+      },
+      {
+        slug: "cas-energy-uet-peshawar",
+        name: "Center of Advanced Studies (Energy)",
+        location: "UET, Peshawar",
+        image: {
+          src: "/images/unicon/projects/cas-energy-uet-peshawar.webp",
+          alt: "Entrance court of the Center of Advanced Studies (Energy) at UET, Peshawar",
         },
       },
       {
