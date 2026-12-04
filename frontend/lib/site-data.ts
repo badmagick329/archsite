@@ -6,11 +6,12 @@ export const contactDetails = {
   email: "uniconconsulting@gmail.com",
   phone: "+92 42 35711390-93",
   phoneHref: "tel:+924235711390",
-  // Each office is its address lines; the client added Cavalry Ground beside
-  // Gulberg (client chat, 2026-12-04).
+  // Each office is its address lines; the client added the Cavalry office
+  // beside Gulberg and asked to leave "Ground" out of its address. It has no
+  // landline, so the one phone number serves both (client chat, 2026-12-04).
   offices: [
     ["34-A Main Gulberg", "Lahore, Pakistan"],
-    ["257 Street 9, Cavalry Ground", "Lahore Cantt, Pakistan"],
+    ["257 Street 9, Cavalry", "Lahore Cantt, Pakistan"],
   ],
 } as const;
 
